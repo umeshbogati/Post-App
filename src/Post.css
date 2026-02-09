@@ -1,0 +1,9 @@
+.post__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem ;
+}
+
+.post {
+    outline: 1px solid red;
+}
